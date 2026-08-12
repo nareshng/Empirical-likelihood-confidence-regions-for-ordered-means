@@ -1,0 +1,15 @@
+{
+  "seed_main": 20260729,
+  "seed_composite_local_power": 20260730,
+  "critical_values": {
+    "chi1_95": 3.8415,
+    "chi2_95": 5.9915,
+    "bar01_95": 2.7055,
+    "bar12_95": 5.1384
+  },
+  "reps_main": 400,
+  "reps_power": 300,
+  "models": ["normal", "t5", "lognormal"],
+  "rhos": [-0.5, 0.3, 0.8],
+  "sample_sizes": [30, 60, 100]
+}
