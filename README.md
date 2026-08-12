@@ -1,1 +1,11 @@
 # Empirical-likelihood-confidence-regions-for-ordered-means
+
+This paper develops empirical likelihood methods for inference on two population means known to follow an order restriction. The central difficulty is that the usual likelihood theory changes when the true means are equal, because this equality forms the boundary of the restricted parameter space. The paper distinguishes inference for a specified mean vector from testing equality when the common mean is unknown. Although both problems involve the same boundary, they have different limiting distributions and therefore require different critical values.
+
+For a fixed mean vector inside the ordered region, the standard chi-square calibration remains valid. At equality, however, the limiting law becomes a mixture of chi-square distributions. When the common mean is profiled out in the equality-versus-order test, a different mixture arises. The paper provides a direct geometric derivation of these results through quadratic projection onto a half-space.
+
+An exact finite-sample profiling identity reduces optimization over bivariate means with a specified difference to ordinary scalar empirical likelihood for paired differences. This identity simplifies computation, clarifies the relationship with earlier ordered-mean tests, and supports localization of the constrained maximizer. Convex-hull infeasibility is treated as a property of empirical likelihood rather than as numerical failure.
+
+The paper also studies parameters approaching the equality boundary as sample size increases. The resulting local limit connects the fixed-boundary and fixed-interior regimes and demonstrates that pointwise confidence-region calibrations need not provide uniform coverage near the boundary. It further distinguishes a genuinely constrained interval for the nonnegative mean difference from an ordinary interval merely intersected with the nonnegative parameter space.
+
+Monte Carlo experiments under normal, heavy-tailed, and skewed distributions evaluate coverage, size, power, dependence sensitivity, and numerical reliability. Public paired-data examples illustrate the different inferential targets. Overall, the study provides theoretically justified calibration, computational reduction, and reproducible guidance for empirical likelihood inference under bivariate order restrictions.
